@@ -4,11 +4,9 @@ I created a particle shooter that activates when the spacebar is pressed on the 
 
 Process: 
 First, I added a particle system and adjusted some of its properties to achieve the desired visual effect. 
-
 ![Screenshot 2024-03-25 at 10 02 39 PM](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/assets/53731774/7921c752-ed55-4546-bb8e-6018c994f37a)
 
 Then, I added a sphere GameObject that is controlled by key presses and allows the particles to follow its path. Below is the script I used. 
-
 ![Screenshot 2024-03-25 at 9 58 14 PM](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/assets/53731774/2e0934aa-5eeb-4168-a73d-021cb3999d4c)
 
 Additionally, I made the sphere invisible by adding it to my asset folder and setting its visibility to false in the code:
