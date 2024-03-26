@@ -20,5 +20,4 @@ Challenge:
 Figuring out the visuals - Adjusting the particle system properties such as the number of particles, emission rate, and speed to achieve the desired visual effect was quite challenging. I had to experiment with different settings until I found the right combination.
 To add a playful element, I decided to incorporate key commands to control the particle shooter. This added an interactive aspect to the experience, allowing users to trigger the particle effect at will by pressing a key on the keyboard.
 
-Script:
 
