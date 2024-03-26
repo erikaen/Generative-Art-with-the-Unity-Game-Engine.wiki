@@ -2,6 +2,7 @@
 
 I created a particle shooter that activates when the spacebar is pressed on the keyboard. When the spacebar is pressed, particles are shot in a cursive pattern, and their color changes from green to pink. 
 
+
 Process: 
 First, I added a particle system and adjusted some of its properties to achieve the desired visual effect. 
 
@@ -21,3 +22,9 @@ Figuring out the visuals - Adjusting the particle system properties such as the 
 To add a playful element, I decided to incorporate key commands to control the particle shooter. This added an interactive aspect to the experience, allowing users to trigger the particle effect at will by pressing a key on the keyboard.
 
 
+Resource:
+https://docs.unity3d.com/ScriptReference/Renderer-enabled.html
+
+Inspiration:
+https://borisfx.com/products/particle-illusion/?product=particle-illusion-pro&host=standalone&purchase-options=new-annual-subscription
+<img width="406" alt="Screenshot 2024-03-25 at 10 21 13 PM" src="https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/assets/53731774/151e3c0a-ea98-4f24-918f-ad1638022d88">
