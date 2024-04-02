@@ -10,7 +10,7 @@ https://youtu.be/ZXVtUARKWLc
 ## Code:
 [Particle Lifetime and Renderer Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particle.cs)
 
-[Particle, Sphere, and Cube Prefab Generate Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particleshoot.cs)
+[Particle, Sphere, and Cube Prefab Generate Code(Attached to the GameObject](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particleshoot.cs)
 
 ## Challenge: 
 - Ensuring that the random selection of particle prefabs from the particlePrefabs array is fair and consistent. 
