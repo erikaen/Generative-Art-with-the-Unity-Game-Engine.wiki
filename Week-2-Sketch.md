@@ -8,6 +8,7 @@ Then, I added a sphere GameObject that is controlled by key presses and allows t
 
 ## Code:
 [Particle Lifetime and Renderer Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particle.cs)
+[Particle, Sphere, and Cube Prefab Generate Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particleshoot.cs)
 
 ## Challenge: 
 Figuring out the visuals - Adjusting the particle system properties such as the number of particles, emission rate, and speed to achieve the desired visual effect was quite challenging. I had to experiment with different settings until I found the right combination.
