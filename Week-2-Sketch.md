@@ -19,6 +19,8 @@ To add a playful element, I decided to incorporate key commands to control the p
 ## Resource:
 https://docs.unity3d.com/ScriptReference/Renderer-enabled.html
 
+https://docs.unity3d.com/560/Documentation/ScriptReference/Random.html
+
 ## Inspiration:
 https://borisfx.com/products/particle-illusion/?product=particle-illusion-pro&host=standalone&purchase-options=new-annual-subscription
 <img width="406" alt="Screenshot 2024-03-25 at 10 21 13 PM" src="https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/assets/53731774/151e3c0a-ea98-4f24-918f-ad1638022d88">
