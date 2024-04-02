@@ -1,10 +1,11 @@
-I made some updates on my previous particle unity project. Now the particles are generated when the mouse is clicked. particles shot randomly in positions and rotations, and their color changes from green to pink. 
+## Video Documentation:
+https://youtu.be/ZXVtUARKWLc
 
-
-## Process: 
-First, I added a particle system and adjusted some of its properties to achieve the desired visual effect. 
-
-Then, I added a sphere GameObject that is controlled by key presses and allows the particles to follow its path. Below is the script I used.
+## Updates: 
+- Particles are now generated on mouse click.
+- Particles are shot randomly in terms of positions and rotations.
+- Random spawning of light sources alongside particles.
+- Introduction of various shapes such as squares and spheres with alternating black and white colors.
 
 ## Code:
 [Particle Lifetime and Renderer Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particle.cs)
@@ -12,9 +13,9 @@ Then, I added a sphere GameObject that is controlled by key presses and allows t
 [Particle, Sphere, and Cube Prefab Generate Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particleshoot.cs)
 
 ## Challenge: 
-Figuring out the visuals - Adjusting the particle system properties such as the number of particles, emission rate, and speed to achieve the desired visual effect was quite challenging. I had to experiment with different settings until I found the right combination.
-To add a playful element, I decided to incorporate key commands to control the particle shooter. This added an interactive aspect to the experience, allowing users to trigger the particle effect at will by pressing a key on the keyboard.
-
+- Ensuring that the random selection of particle prefabs from the particlePrefabs array is fair and consistent. 
+- Randomizing the positions and rotations of the particles. Particularly in ensuring that the particles are distributed evenly and realistically within the scene. Achieving a natural and visually appealing distribution while avoiding clustering or sparse areas.
+- When particles are spawned randomly, there's a risk of collisions between them or with other objects in the scene. 
 
 ## Resource:
 https://docs.unity3d.com/ScriptReference/Renderer-enabled.html
