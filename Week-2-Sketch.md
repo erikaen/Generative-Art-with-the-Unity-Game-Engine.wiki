@@ -8,6 +8,7 @@ Then, I added a sphere GameObject that is controlled by key presses and allows t
 
 ## Code:
 [Particle Lifetime and Renderer Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particle.cs)
+
 [Particle, Sphere, and Cube Prefab Generate Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particleshoot.cs)
 
 ## Challenge: 
