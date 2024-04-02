@@ -7,7 +7,7 @@ First, I added a particle system and adjusted some of its properties to achieve 
 Then, I added a sphere GameObject that is controlled by key presses and allows the particles to follow its path. Below is the script I used.
 
 ## Code:
-
+[Particle Lifetime and Renderer Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particle.cs)
 
 ## Challenge: 
 Figuring out the visuals - Adjusting the particle system properties such as the number of particles, emission rate, and speed to achieve the desired visual effect was quite challenging. I had to experiment with different settings until I found the right combination.
