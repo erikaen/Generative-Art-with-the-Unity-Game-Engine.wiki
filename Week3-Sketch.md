@@ -14,18 +14,10 @@ https://youtu.be/CAwt3FQOphw
   - Randomization: Random.value, which returns a random number between 0.0 and 1.0, multiplied by heightMultiplier to determine the initial height of each vertex. 
 
 ## Code:
-[Mesh Generator Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week2/particle.cs)
+[Mesh Generator Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week3/MeshGenerator.cs)
 
 ## Challenge: 
-- Ensuring that the random selection of particle prefabs from the particlePrefabs array is fair and consistent. 
-- Randomizing the positions and rotations of the particles. Particularly in ensuring that the particles are distributed evenly and realistically within the scene. Achieving a natural and visually appealing distribution while avoiding clustering or sparse areas.
-- When particles are spawned randomly, there's a risk of collisions between them or with other objects in the scene. 
+- The transition from the vertices' random initial heights to their Perlin noise-determined heights was too abrupt, causing the animation to look jarring at the start. This issue was especially noticeable when restarting the scene, as the mesh would abruptly shift from its last animated state to a new random configuration. I decided to blend the initial random heights with the Perlin noise heights more smoothly. I introduced a blending factor that would gradually decrease over time, allowing for a smoother transition from the random start to the noise-driven animation.
 
 ## Resource:
-https://docs.unity3d.com/ScriptReference/Renderer-enabled.html
-
-https://docs.unity3d.com/560/Documentation/ScriptReference/Random.html
-
-## Inspiration:
-https://borisfx.com/products/particle-illusion/?product=particle-illusion-pro&host=standalone&purchase-options=new-annual-subscription
-<img width="406" alt="Screenshot 2024-03-25 at 10 21 13 PM" src="https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/assets/53731774/151e3c0a-ea98-4f24-918f-ad1638022d88">
+https://www.youtube.com/watch?v=64NblGkAabk
