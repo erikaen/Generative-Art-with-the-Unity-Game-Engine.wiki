@@ -1,16 +1,15 @@
 ## Video Documentation:
-https://youtu.be/g02ENsATLkM
+https://youtu.be/2TfHKHymqAc
 
 ## Process: 
-- Loop through the number of objects to create, randomly choosing between two types of sphere prefabs. Position them randomly within a specified range.
-- Each sphere is equipped with a Rigidbody for physics interactions, and a Sphere Collider for collision detection.
-- Apply a random force and torque to each sphere to simulate varied and naturalistic movement. The force and direction are determined randomly within specified limits.
-- Randomly connect spheres with either a SpringJoint or HingeJoint to introduce complex inter-object dynamics.
-- Randomly instantiate lights attached to some spheres, enhancing visual dynamics and emphasizing the random movement patterns.
-- A coroutine (ApplyWindForce) runs continuously, applying a wind force in a specified direction and with set strength to all spheres, simulating environmental influence.
+- Create a grid of cells, each randomly set as land or water based on a percentage threshold. Each cell is visually represented by a cube prefab, with different colors for land and water.
+- Instantiate cube prefabs for each cell at their respective grid positions. Land might be green, and water might be blue.
+- Apply a smoothing function to the map to adjust the distribution of land and water cells. This function helps create larger, more realistic landmasses by making each cell more like its neighbors.
+- Implement functionality for cells to change based on predefined rules, simulating environmental effects like erosion.
 
 ## Code:
-[Sphere Collision Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week4/PhysicsArtwork.cs)
+[Map Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Week5.cs/ContinentMap.cs)
 
 ## Challenge: 
-- Ensuring that the joints and physics interactions did not result in unrealistic behavior or excessive computational overhead was a challenge. Adjusting the joint properties and physics settings for optimal performance and visual realism required iterative testing and fine-tuning.
+- Adjusting the smoothing logic was crucial to achieve a balance that produced visually pleasing and realistic landmasses.
+
