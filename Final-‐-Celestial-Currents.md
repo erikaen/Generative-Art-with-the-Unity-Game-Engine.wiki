@@ -5,6 +5,8 @@ https://itserierika.itch.io/final5
 https://itserierika.itch.io/final4
 https://itserierika.itch.io/final3
 
+## Video Documentation:
+
 
 ## Code:
 [Light Fade Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/FadeInOutLight.cs)
@@ -56,13 +58,4 @@ During demonstrations, my friends were particularly drawn to the hypnotic effect
 - Adding varied motion patterns for the particles to increase complexity.
 - Experimenting with different lighting and shader effects to enrich the visual depth and contrast of the spheres.
 - Developing a version that includes interactive elements, allowing users to manipulate variables such as speed, direction, and particle behavior to engage more directly with the simulation.
-
-## Video Documentation:
-https://youtu.be/2TfHKHymqAc
-
-## Process: 
-- Create a grid of cells, each randomly set as land or water based on a percentage threshold. Each cell is visually represented by a cube prefab, with different colors for land and water.
-- Instantiate cube prefabs for each cell at their respective grid positions.
-- Apply a smoothing function to the map to adjust the distribution of land and water cells. This function helps create larger, more realistic landmasses by making each cell more like its neighbors.
-- Implement functionality for cells to change based on predefined rules, simulating environmental effects like erosion.
 
