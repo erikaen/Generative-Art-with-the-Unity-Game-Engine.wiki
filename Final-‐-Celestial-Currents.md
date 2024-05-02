@@ -43,11 +43,11 @@ Inspired by the orderly chaos found in natural systems such as celestial orbits 
 I was trying to focus on achieving realistic particle dynamics and smooth rotational movements without user interaction. The main challenge was optimizing these systems to run efficiently on web platforms while maintaining high visual fidelity. Adjustments were frequently made to the particle system parameters to balance visual appeal with computational performance.
 
 ## Code References:
-- [Particle Youtube Tutorial] (https://www.youtube.com/watch?v=FEA1wTMJAR0)
+- [Particle Youtube Tutorial](https://www.youtube.com/watch?v=FEA1wTMJAR0)
 
-- [VFX with C# Script (Even though I did not really get to this)] (https://www.youtube.com/watch?v=fYqdsFsUnJA)
+- [VFX with C# Script (Even though I did not really get to this)](https://www.youtube.com/watch?v=fYqdsFsUnJA)
 
-- [Firework Particle] (https://www.youtube.com/watch?v=nlLow7DbKkY)
+- [Firework Particle](https://www.youtube.com/watch?v=nlLow7DbKkY)
 
 ## User Testing/Feedback:
 During demonstrations, my friends were particularly drawn to the hypnotic effects of the rotations and the fluid-like motion of the particles. Feedback primarily focused on visual aspects such as the speed of rotation and particle density, which were adjusted to enhance the visual impact and maintain smooth performance.
