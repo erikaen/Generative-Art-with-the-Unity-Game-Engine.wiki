@@ -9,7 +9,9 @@ https://youtu.be/2TfHKHymqAc
 
 ## Code:
 [Light Fade Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/FadeInOutLight.cs)
-[Shader Fade Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/FadeInOutLight.cs)
+[Shader Fade Code Applied to Particles](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/FadeInOutShaderColor.cs)
+[Main Particle Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/FadeInOutParticles.cs)
+[Sphere Rotation Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/RotateAround.cs)
 
 ## Challenge: 
 - Adjusting the smoothing logic was crucial to achieve a balance that produced visually pleasing and realistic landmasses.
