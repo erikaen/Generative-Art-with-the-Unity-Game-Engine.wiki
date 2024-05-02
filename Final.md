@@ -8,7 +8,8 @@ https://youtu.be/2TfHKHymqAc
 - Implement functionality for cells to change based on predefined rules, simulating environmental effects like erosion.
 
 ## Code:
-[Map Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/tree/main/Final)
+[Light Fade Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/FadeInOutLight.cs)
+[Shader Fade Code](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/blob/main/Final/FadeInOutLight.cs)
 
 ## Challenge: 
 - Adjusting the smoothing logic was crucial to achieve a balance that produced visually pleasing and realistic landmasses.
