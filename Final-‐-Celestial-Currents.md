@@ -35,7 +35,7 @@ Inspired by the orderly chaos found in natural systems such as celestial orbits 
 - [HYBRID BOIDS](https://www.behance.net/gallery/135198397/Hybrid-Boids?tracking_source=search_projects%7Cunity+art&l=21)
 ![4161714624898_ pic](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/assets/53731774/579626c9-206a-42d7-a367-896384c37930)
 
-- [.atomic]（https://www.behance.net/gallery/127440685/atomic-algorithmic-portrait?tracking_source=search_projects|sphere+particle&l=0)
+- [.atomic](https://www.behance.net/gallery/127440685/atomic-algorithmic-portrait?tracking_source=search_projects|sphere+particle&l=0)
 
 ![4171714624970_ pic](https://github.com/erikaen/Generative-Art-with-the-Unity-Game-Engine/assets/53731774/134743d6-bd81-40af-bc59-9d74b0a75817)
 
